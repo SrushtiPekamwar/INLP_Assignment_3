@@ -1,0 +1,117 @@
+  > Cipher Vocabulary (105 tokens): ['00', '01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31', '32', '33', '34', '35', '36', '37', '38', '39', '40', '41', '42', '43', '44', '45', '46', '47', '48', '49', '50', '51', '52', '53', '54', '55', '56', '57', '58', '59', '60', '61', '62', '63', '64', '65', '66', '67', '68', '69', '70', '71', '72', '73', '74', '75', '76', '77', '78', '79', '80', '81', '82', '83', '84', '85', '86', '87', '88', '89', '9', '90', '91', '92', '93', '94', '95', '96', '97', '98', '99', '<EOS>', '<PAD>', '<SOS>', '<UNK>']
+  > Character Vocabulary (57 chars): [' ', 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z', 'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z'] (+ specials)
+
+[2/3] DATA SPLIT SUMMARY:
+  > Total dataset size: 56833 samples
+  > Training set size:  48308 samples (378 batches)
+  > Validation set size: 4262 samples (34 batches)
+  > Test set size:       4263 samples
+  > Batch Size:         128
+
+[3/3] MODEL ARCHITECTURE (Manual RNN):
+  > Embedding Dimension: 128
+  > Hidden Dimension:    512
+  > Total Parameters:    371,385
+--------------------------------------------------
+STARTING TRAINING ON DEVICE: mps
+
+Epoch 1: Train Loss 2.5869 | Val Loss 2.1981
+         Val Acc: Char 32.69% | Word 7.89% | Lev 165.28
+Epoch 2: Train Loss 2.2643 | Val Loss 2.1707
+         Val Acc: Char 32.85% | Word 8.23% | Lev 164.70
+Epoch 3: Train Loss 2.2080 | Val Loss 2.1522
+         Val Acc: Char 33.30% | Word 8.33% | Lev 164.21
+Epoch 4: Train Loss 2.1817 | Val Loss 2.1366
+         Val Acc: Char 33.83% | Word 8.98% | Lev 163.78
+Epoch 5: Train Loss 2.1628 | Val Loss 2.1201
+         Val Acc: Char 34.80% | Word 9.66% | Lev 163.09
+Epoch 6: Train Loss 2.1452 | Val Loss 2.0982
+         Val Acc: Char 35.64% | Word 10.51% | Lev 161.92
+Epoch 7: Train Loss 2.1256 | Val Loss 2.0711
+         Val Acc: Char 37.06% | Word 11.32% | Lev 160.80
+Epoch 8: Train Loss 2.0994 | Val Loss 2.0245
+         Val Acc: Char 38.96% | Word 12.60% | Lev 158.75
+Epoch 9: Train Loss 2.0646 | Val Loss 1.9691
+         Val Acc: Char 41.32% | Word 14.18% | Lev 156.39
+Epoch 10: Train Loss 2.0254 | Val Loss 1.9087
+         Val Acc: Char 43.76% | Word 15.89% | Lev 153.93
+Epoch 11: Train Loss 1.9824 | Val Loss 1.8410
+         Val Acc: Char 46.39% | Word 17.72% | Lev 151.61
+Epoch 12: Train Loss 1.9381 | Val Loss 1.7774
+         Val Acc: Char 48.65% | Word 19.10% | Lev 149.45
+Epoch 13: Train Loss 1.8941 | Val Loss 1.7139
+         Val Acc: Char 51.01% | Word 21.06% | Lev 147.22
+Epoch 14: Train Loss 1.8551 | Val Loss 1.6609
+         Val Acc: Char 52.83% | Word 22.58% | Lev 145.31
+Epoch 15: Train Loss 1.8204 | Val Loss 1.6149
+         Val Acc: Char 54.35% | Word 24.09% | Lev 143.61
+Epoch 16: Train Loss 1.7892 | Val Loss 1.5730
+         Val Acc: Char 55.97% | Word 25.55% | Lev 142.55
+Epoch 17: Train Loss 1.7620 | Val Loss 1.5366
+         Val Acc: Char 56.94% | Word 26.11% | Lev 141.81
+Epoch 18: Train Loss 1.7379 | Val Loss 1.5080
+         Val Acc: Char 57.83% | Word 27.17% | Lev 141.05
+Epoch 19: Train Loss 1.7162 | Val Loss 1.4843
+         Val Acc: Char 58.85% | Word 28.39% | Lev 139.85
+Epoch 20: Train Loss 1.6964 | Val Loss 1.4496
+         Val Acc: Char 59.96% | Word 29.00% | Lev 139.00
+Epoch 21: Train Loss 1.6770 | Val Loss 1.4261
+         Val Acc: Char 60.96% | Word 29.95% | Lev 138.30
+Epoch 22: Train Loss 1.6637 | Val Loss 1.4047
+         Val Acc: Char 61.54% | Word 30.57% | Lev 137.66
+Epoch 23: Train Loss 1.6457 | Val Loss 1.3852
+         Val Acc: Char 62.08% | Word 30.90% | Lev 137.25
+Epoch 24: Train Loss 1.6314 | Val Loss 1.3658
+         Val Acc: Char 62.63% | Word 31.55% | Lev 136.90
+Epoch 25: Train Loss 1.6191 | Val Loss 1.3465
+         Val Acc: Char 63.41% | Word 32.20% | Lev 136.20
+Epoch 26: Train Loss 1.6064 | Val Loss 1.3311
+         Val Acc: Char 63.84% | Word 32.74% | Lev 135.68
+Epoch 27: Train Loss 1.5927 | Val Loss 1.3155
+         Val Acc: Char 64.43% | Word 33.20% | Lev 134.74
+Epoch 28: Train Loss 1.5812 | Val Loss 1.2999
+         Val Acc: Char 64.92% | Word 33.88% | Lev 134.12
+Epoch 29: Train Loss 1.5746 | Val Loss 1.2861
+         Val Acc: Char 65.33% | Word 34.21% | Lev 134.40
+Epoch 30: Train Loss 1.5608 | Val Loss 1.2741
+         Val Acc: Char 65.83% | Word 34.56% | Lev 133.61
+Epoch 31: Train Loss 1.5527 | Val Loss 1.2608
+         Val Acc: Char 66.09% | Word 34.99% | Lev 133.62
+Epoch 32: Train Loss 2.1020 | Val Loss 2.0359
+         Val Acc: Char 38.19% | Word 13.97% | Lev 159.97
+Epoch 33: Train Loss 2.0550 | Val Loss 1.9075
+         Val Acc: Char 43.77% | Word 16.82% | Lev 153.63
+Epoch 34: Train Loss 1.9616 | Val Loss 1.7893
+         Val Acc: Char 48.46% | Word 20.42% | Lev 149.57
+Epoch 35: Train Loss 1.8625 | Val Loss 1.6357
+         Val Acc: Char 54.22% | Word 23.96% | Lev 143.69
+Epoch 36: Train Loss 1.7653 | Val Loss 1.5162
+         Val Acc: Char 58.32% | Word 27.22% | Lev 140.10
+Epoch 37: Train Loss 1.7071 | Val Loss 1.4511
+         Val Acc: Char 60.41% | Word 28.98% | Lev 138.46
+Epoch 38: Train Loss 1.7367 | Val Loss 1.5119
+         Val Acc: Char 58.17% | Word 27.24% | Lev 140.13
+Epoch 39: Train Loss 1.6846 | Val Loss 1.4204
+         Val Acc: Char 61.29% | Word 29.89% | Lev 136.98
+Epoch 40: Train Loss 1.8245 | Val Loss 1.4895
+         Val Acc: Char 59.32% | Word 28.40% | Lev 139.78
+Epoch 41: Train Loss 1.8879 | Val Loss 1.5033
+         Val Acc: Char 59.34% | Word 27.78% | Lev 139.25
+Early stopping triggered after 10 epochs without improvement.
+
+==================================================
+           FINAL DECRYPTION PERFORMANCE
+==================================================
+  > Samples Tested:       4263
+  > Total Batches:       67
+  > Total Characters Gen: 844,060
+--------------------------------------------------
+  [METRICS]
+  > Character Accuracy:    65.70% (Correct chars / Total chars)
+  > Word Accuracy:         34.64% (Correct words / Total words)
+  > Levenshtein Distance: 133.74 (Average edits to reach target)
+--------------------------------------------------
+  > Results saved to:     outputs/task1_rnn/predictions.txt
+==================================================
+
+

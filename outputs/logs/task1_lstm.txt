@@ -1,0 +1,233 @@
+
+[1/3] INITIALIZING DATASET...
+  > Cipher Vocabulary (105 tokens): ['00', '01', '02', '03', '04', '05', '06', '07', '08', '09']...
+  > Character Vocabulary (57 chars): [' ', 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z', 'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z'] (+ specials)
+
+[2/3] DATA SPLIT SUMMARY:
+  > Total dataset size: 56833 samples
+  > Training set size:  48308 samples (378 batches)
+  > Validation set size: 4262 samples (34 batches)
+  > Test set size:       4263 samples
+
+[3/3] MODEL ARCHITECTURE (Manual LSTM):
+  > Embedding Dimension: 128
+  > Hidden Dimension:    512
+  > Total Parameters:    1,357,497
+--------------------------------------------------
+STARTING TRAINING ON DEVICE: mps
+
+Epoch 1: Train Loss 2.2907 | Val Loss 2.0938
+         Val Acc: Char 35.31% | Word 10.83% | Lev 163.02
+Epoch 2: Train Loss 2.0793 | Val Loss 1.9628
+         Val Acc: Char 39.54% | Word 14.20% | Lev 158.80
+Epoch 3: Train Loss 1.9445 | Val Loss 1.8086
+         Val Acc: Char 44.64% | Word 19.09% | Lev 154.15
+Epoch 4: Train Loss 1.8123 | Val Loss 1.6792
+         Val Acc: Char 48.86% | Word 23.79% | Lev 150.06
+Epoch 5: Train Loss 1.7078 | Val Loss 1.5759
+         Val Acc: Char 51.99% | Word 27.33% | Lev 147.08
+Epoch 6: Train Loss 1.6209 | Val Loss 1.4834
+         Val Acc: Char 54.96% | Word 30.62% | Lev 144.14
+Epoch 7: Train Loss 1.5425 | Val Loss 1.4004
+         Val Acc: Char 57.64% | Word 33.28% | Lev 141.51
+Epoch 8: Train Loss 1.4721 | Val Loss 1.3264
+         Val Acc: Char 60.09% | Word 35.91% | Lev 139.24
+Epoch 9: Train Loss 1.4112 | Val Loss 1.2650
+         Val Acc: Char 62.11% | Word 38.08% | Lev 137.39
+Epoch 10: Train Loss 1.3593 | Val Loss 1.2112
+         Val Acc: Char 63.84% | Word 39.91% | Lev 135.98
+Epoch 11: Train Loss 1.3132 | Val Loss 1.1628
+         Val Acc: Char 65.40% | Word 41.51% | Lev 134.50
+Epoch 12: Train Loss 1.2738 | Val Loss 1.1220
+         Val Acc: Char 66.63% | Word 42.93% | Lev 133.35
+Epoch 13: Train Loss 1.2395 | Val Loss 1.0886
+         Val Acc: Char 67.72% | Word 44.24% | Lev 132.48
+Epoch 14: Train Loss 1.2096 | Val Loss 1.0585
+         Val Acc: Char 68.72% | Word 45.19% | Lev 131.54
+Epoch 15: Train Loss 1.1830 | Val Loss 1.0313
+         Val Acc: Char 69.55% | Word 46.34% | Lev 130.93
+Epoch 16: Train Loss 1.1592 | Val Loss 1.0073
+         Val Acc: Char 70.25% | Word 47.07% | Lev 130.27
+Epoch 17: Train Loss 1.1362 | Val Loss 0.9834
+         Val Acc: Char 71.03% | Word 48.08% | Lev 129.44
+Epoch 18: Train Loss 1.1196 | Val Loss 0.9616
+         Val Acc: Char 71.81% | Word 48.84% | Lev 128.78
+Epoch 19: Train Loss 1.0952 | Val Loss 0.9415
+         Val Acc: Char 72.44% | Word 49.47% | Lev 128.29
+Epoch 20: Train Loss 1.0775 | Val Loss 0.9205
+         Val Acc: Char 73.18% | Word 50.40% | Lev 127.56
+Epoch 21: Train Loss 1.0605 | Val Loss 0.9031
+         Val Acc: Char 73.77% | Word 50.92% | Lev 127.05
+Epoch 22: Train Loss 1.0430 | Val Loss 0.8853
+         Val Acc: Char 74.36% | Word 51.62% | Lev 126.62
+Epoch 23: Train Loss 1.0280 | Val Loss 0.8667
+         Val Acc: Char 75.02% | Word 52.39% | Lev 125.98
+Epoch 24: Train Loss 1.0132 | Val Loss 0.8504
+         Val Acc: Char 75.52% | Word 52.83% | Lev 125.50
+Epoch 25: Train Loss 0.9990 | Val Loss 0.8366
+         Val Acc: Char 76.02% | Word 53.37% | Lev 124.89
+Epoch 26: Train Loss 0.9845 | Val Loss 0.8211
+         Val Acc: Char 76.50% | Word 53.79% | Lev 124.51
+Epoch 27: Train Loss 1.0119 | Val Loss 1.1527
+         Val Acc: Char 65.97% | Word 42.03% | Lev 134.31
+Epoch 28: Train Loss 0.9940 | Val Loss 0.8042
+         Val Acc: Char 77.08% | Word 54.46% | Lev 124.12
+Epoch 29: Train Loss 0.9545 | Val Loss 0.7928
+         Val Acc: Char 77.45% | Word 54.78% | Lev 123.70
+Epoch 30: Train Loss 0.9449 | Val Loss 0.7834
+         Val Acc: Char 77.75% | Word 55.18% | Lev 123.44
+Epoch 31: Train Loss 0.9368 | Val Loss 0.7718
+         Val Acc: Char 78.12% | Word 55.68% | Lev 123.09
+Epoch 32: Train Loss 0.9290 | Val Loss 0.7641
+         Val Acc: Char 78.39% | Word 55.85% | Lev 122.75
+Epoch 33: Train Loss 0.9213 | Val Loss 0.7535
+         Val Acc: Char 78.72% | Word 56.26% | Lev 122.53
+Epoch 34: Train Loss 0.9128 | Val Loss 0.7448
+         Val Acc: Char 79.00% | Word 56.46% | Lev 122.23
+Epoch 35: Train Loss 0.9049 | Val Loss 0.7362
+         Val Acc: Char 79.22% | Word 56.72% | Lev 122.10
+Epoch 36: Train Loss 0.9001 | Val Loss 0.7282
+         Val Acc: Char 79.53% | Word 57.16% | Lev 121.76
+Epoch 37: Train Loss 0.8895 | Val Loss 0.7189
+         Val Acc: Char 79.80% | Word 57.49% | Lev 121.48
+Epoch 38: Train Loss 0.8800 | Val Loss 0.7101
+         Val Acc: Char 80.06% | Word 57.66% | Lev 121.24
+Epoch 39: Train Loss 0.8738 | Val Loss 0.7033
+         Val Acc: Char 80.32% | Word 57.93% | Lev 121.13
+Epoch 40: Train Loss 0.8665 | Val Loss 0.6938
+         Val Acc: Char 80.56% | Word 58.16% | Lev 120.74
+Epoch 41: Train Loss 0.8666 | Val Loss 0.6989
+         Val Acc: Char 80.58% | Word 58.13% | Lev 120.82
+Epoch 42: Train Loss 0.8575 | Val Loss 0.6879
+         Val Acc: Char 80.87% | Word 58.74% | Lev 120.53
+Epoch 43: Train Loss 0.8457 | Val Loss 0.6727
+         Val Acc: Char 81.33% | Word 59.23% | Lev 120.07
+Epoch 44: Train Loss 0.8442 | Val Loss 0.6690
+         Val Acc: Char 81.52% | Word 59.31% | Lev 119.94
+Epoch 45: Train Loss 0.8334 | Val Loss 0.6610
+         Val Acc: Char 81.78% | Word 59.62% | Lev 119.68
+Epoch 46: Train Loss 0.8269 | Val Loss 0.6531
+         Val Acc: Char 81.98% | Word 59.88% | Lev 119.48
+Epoch 47: Train Loss 0.9148 | Val Loss 0.6668
+         Val Acc: Char 81.71% | Word 59.30% | Lev 119.84
+Epoch 48: Train Loss 0.8280 | Val Loss 0.6491
+         Val Acc: Char 82.22% | Word 60.13% | Lev 119.33
+Epoch 49: Train Loss 0.8170 | Val Loss 0.6425
+         Val Acc: Char 82.34% | Word 60.23% | Lev 119.18
+Epoch 50: Train Loss 0.8113 | Val Loss 0.6393
+         Val Acc: Char 82.46% | Word 60.41% | Lev 119.05
+Epoch 51: Train Loss 0.8095 | Val Loss 0.6500
+         Val Acc: Char 82.12% | Word 60.13% | Lev 119.39
+Epoch 52: Train Loss 0.8152 | Val Loss 0.6322
+         Val Acc: Char 82.73% | Word 60.76% | Lev 118.82
+Epoch 53: Train Loss 0.8026 | Val Loss 0.6291
+         Val Acc: Char 82.79% | Word 60.73% | Lev 118.77
+Epoch 54: Train Loss 0.8028 | Val Loss 0.7143
+         Val Acc: Char 79.82% | Word 57.58% | Lev 121.46
+Epoch 55: Train Loss 0.8312 | Val Loss 0.6287
+         Val Acc: Char 82.91% | Word 61.05% | Lev 118.65
+Epoch 56: Train Loss 0.7946 | Val Loss 0.6193
+         Val Acc: Char 83.15% | Word 61.23% | Lev 118.43
+Epoch 57: Train Loss 0.7897 | Val Loss 0.6140
+         Val Acc: Char 83.33% | Word 61.43% | Lev 118.26
+Epoch 58: Train Loss 0.7859 | Val Loss 0.6092
+         Val Acc: Char 83.43% | Word 61.52% | Lev 118.17
+Epoch 59: Train Loss 0.7893 | Val Loss 0.6133
+         Val Acc: Char 83.27% | Word 61.53% | Lev 118.30
+Epoch 60: Train Loss 0.7811 | Val Loss 0.6022
+         Val Acc: Char 83.64% | Word 61.68% | Lev 117.97
+Epoch 61: Train Loss 0.7985 | Val Loss 0.6836
+         Val Acc: Char 81.01% | Word 58.42% | Lev 120.32
+Epoch 62: Train Loss 0.7968 | Val Loss 0.6023
+         Val Acc: Char 83.66% | Word 61.92% | Lev 118.00
+Epoch 63: Train Loss 0.7725 | Val Loss 0.5966
+         Val Acc: Char 83.81% | Word 62.17% | Lev 117.77
+Epoch 64: Train Loss 0.7691 | Val Loss 0.5892
+         Val Acc: Char 84.06% | Word 62.29% | Lev 117.57
+Epoch 65: Train Loss 0.7626 | Val Loss 0.5865
+         Val Acc: Char 84.13% | Word 62.50% | Lev 117.55
+Epoch 66: Train Loss 0.7598 | Val Loss 0.5826
+         Val Acc: Char 84.26% | Word 62.62% | Lev 117.36
+Epoch 67: Train Loss 0.7565 | Val Loss 0.5798
+         Val Acc: Char 84.35% | Word 62.78% | Lev 117.30
+Epoch 68: Train Loss 0.8164 | Val Loss 0.5864
+         Val Acc: Char 84.24% | Word 62.38% | Lev 117.48
+Epoch 69: Train Loss 0.7562 | Val Loss 0.5774
+         Val Acc: Char 84.51% | Word 62.94% | Lev 117.15
+Epoch 70: Train Loss 0.9036 | Val Loss 0.7064
+         Val Acc: Char 81.03% | Word 57.40% | Lev 120.46
+Epoch 71: Train Loss 0.8103 | Val Loss 0.5957
+         Val Acc: Char 83.97% | Word 61.97% | Lev 117.76
+Epoch 72: Train Loss 0.7665 | Val Loss 0.5812
+         Val Acc: Char 84.38% | Word 62.62% | Lev 117.36
+Epoch 73: Train Loss 0.7539 | Val Loss 0.5748
+         Val Acc: Char 84.55% | Word 62.97% | Lev 117.14
+Epoch 74: Train Loss 0.7501 | Val Loss 0.5738
+         Val Acc: Char 84.63% | Word 63.10% | Lev 117.06
+Epoch 75: Train Loss 0.7456 | Val Loss 0.5678
+         Val Acc: Char 84.79% | Word 63.41% | Lev 116.89
+Epoch 76: Train Loss 0.7416 | Val Loss 0.5647
+         Val Acc: Char 84.88% | Word 63.38% | Lev 116.84
+Epoch 77: Train Loss 0.7415 | Val Loss 0.5915
+         Val Acc: Char 83.85% | Word 62.74% | Lev 117.66
+Epoch 78: Train Loss 0.7423 | Val Loss 0.5597
+         Val Acc: Char 85.02% | Word 63.62% | Lev 116.64
+Epoch 79: Train Loss 0.7355 | Val Loss 0.5561
+         Val Acc: Char 85.10% | Word 63.62% | Lev 116.65
+Epoch 80: Train Loss 0.7424 | Val Loss 0.6359
+         Val Acc: Char 82.77% | Word 61.04% | Lev 118.69
+Epoch 81: Train Loss 0.7716 | Val Loss 0.5565
+         Val Acc: Char 85.14% | Word 63.76% | Lev 116.61
+Epoch 82: Train Loss 0.7634 | Val Loss 0.5670
+         Val Acc: Char 84.78% | Word 63.37% | Lev 116.90
+Epoch 83: Train Loss 0.7784 | Val Loss 0.5659
+         Val Acc: Char 84.80% | Word 63.49% | Lev 116.92
+Epoch 84: Train Loss 0.7333 | Val Loss 0.5525
+         Val Acc: Char 85.28% | Word 64.04% | Lev 116.49
+Epoch 85: Train Loss 0.7270 | Val Loss 0.5487
+         Val Acc: Char 85.42% | Word 64.17% | Lev 116.33
+Epoch 86: Train Loss 0.7237 | Val Loss 0.5447
+         Val Acc: Char 85.42% | Word 64.25% | Lev 116.35
+Epoch 87: Train Loss 0.7222 | Val Loss 0.5426
+         Val Acc: Char 85.55% | Word 64.44% | Lev 116.22
+Epoch 88: Train Loss 0.7904 | Val Loss 0.7276
+         Val Acc: Char 80.51% | Word 57.72% | Lev 120.77
+Epoch 89: Train Loss 0.7744 | Val Loss 0.5632
+         Val Acc: Char 85.06% | Word 63.64% | Lev 116.77
+Epoch 90: Train Loss 0.7323 | Val Loss 0.5514
+         Val Acc: Char 85.36% | Word 64.09% | Lev 116.46
+Epoch 91: Train Loss 0.7212 | Val Loss 0.5400
+         Val Acc: Char 85.65% | Word 64.50% | Lev 116.18
+Epoch 92: Train Loss 0.7162 | Val Loss 0.5453
+         Val Acc: Char 85.47% | Word 64.25% | Lev 116.28
+Epoch 93: Train Loss 0.7160 | Val Loss 0.5391
+         Val Acc: Char 85.65% | Word 64.46% | Lev 116.17
+Epoch 94: Train Loss 0.7121 | Val Loss 0.5305
+         Val Acc: Char 85.89% | Word 64.85% | Lev 115.95
+Epoch 95: Train Loss 0.7390 | Val Loss 0.5597
+         Val Acc: Char 85.12% | Word 63.81% | Lev 116.61
+Epoch 96: Train Loss 0.7205 | Val Loss 0.5312
+         Val Acc: Char 85.93% | Word 64.90% | Lev 115.95
+Epoch 97: Train Loss 0.7064 | Val Loss 0.5261
+         Val Acc: Char 86.09% | Word 65.16% | Lev 115.76
+Epoch 98: Train Loss 0.7040 | Val Loss 0.5235
+         Val Acc: Char 86.12% | Word 65.30% | Lev 115.71
+Epoch 99: Train Loss 0.7196 | Val Loss 0.5328
+         Val Acc: Char 85.90% | Word 64.98% | Lev 115.88
+Epoch 100: Train Loss 0.7008 | Val Loss 0.5229
+         Val Acc: Char 86.13% | Word 65.18% | Lev 115.63
+
+==================================================
+           FINAL DECRYPTION PERFORMANCE (LSTM)
+==================================================
+  > Samples Tested:       4263
+  > Total Characters Gen: 843,422
+--------------------------------------------------
+  [METRICS]
+  > Character Accuracy:    85.69%
+  > Word Accuracy:         64.44%
+  > Levenshtein Distance: 115.74
+--------------------------------------------------
+  > Results saved to:     outputs/task1_lstm/predictions.txt
+==================================================
+

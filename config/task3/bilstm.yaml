@@ -1,0 +1,23 @@
+task1:
+  checkpoint_path: "outputs/task1_lstm/best_model.pt"
+  hf_repo_id: "Rimuru2303/nlp-assignment3-task1-lstm-100-epochs"
+  plain_path: "data/plain.txt"
+  cipher_path: "data/cipher_00.txt"
+  max_seq_len: 200
+
+task2:
+  model_type: "bilstm"
+  checkpoint_path: "outputs/task2_bilstm/best_checkpoint.pt"
+  hf_repo_id: "Rimuru2303/task2-bilstm-mlm-final"
+  plain_path: "data/plain.txt"
+  max_seq_len: 64
+
+pipeline:
+  min_word_freq: 5
+  batch_size: 256
+
+wandb:
+  enabled: true
+  project: "nlp-assignment3"
+  run_name: "task3_bilstm_pipeline"
+  tags: ["task3", "bilstm", "correction"]

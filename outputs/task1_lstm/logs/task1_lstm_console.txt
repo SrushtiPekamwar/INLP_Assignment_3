@@ -1,0 +1,16 @@
+Loading local checkpoint from outputs/task1_lstm/best_model.pt
+
+==================================================
+           FINAL DECRYPTION PERFORMANCE (LSTM)
+==================================================
+  > Samples Tested:       4263
+  > Total Characters Gen: 406,902
+--------------------------------------------------
+  [METRICS]
+  > Character Accuracy:    85.69%
+  > Word Accuracy:         66.86%
+  > Levenshtein Distance:  13.61
+--------------------------------------------------
+  > Results saved to:     outputs/task1_lstm/predictions.txt
+==================================================
+

@@ -1,0 +1,34 @@
+data:
+  plain_path: "data/plain.txt"
+  cipher_path: "data/cipher_00.txt"
+  train_split: 0.85
+  max_seq_len: 200
+
+model:
+  model_type: "lstm"
+  embedding_dim: 128
+  hidden_dim: 512
+  dropout: 0.3
+
+train:
+  epochs: 100
+  batch_size: 128
+  learning_rate: 0.0005
+  weight_decay: 0.0001
+  clip_grad_norm: 1.0
+  patience: 10
+  checkpoint_path: "outputs/task1_lstm/best_model.pt"
+
+evaluate:
+  checkpoint_path: "outputs/task1_lstm/best_model.pt"
+  output_path: "outputs/task1_lstm/predictions.txt"
+
+wandb:
+  enabled: true
+  project: "nlp-assignment3"
+  run_name: "task1_lstm_v2"
+  tags: ["task1", "lstm"]
+
+hf:
+  enabled: true
+  repo_id: "Rimuru2303/nlp-assignment3-task1-lstm-100-epochs"

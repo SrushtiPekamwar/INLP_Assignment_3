@@ -1,0 +1,17 @@
+Loading local checkpoint from outputs/task1_rnn/best_model.pt
+
+==================================================
+           FINAL DECRYPTION PERFORMANCE
+==================================================
+  > Samples Tested:       4263
+  > Total Batches:       67
+  > Total Characters Gen: 406,096
+--------------------------------------------------
+  [METRICS]
+  > Character Accuracy:    65.69% (Correct chars / Total chars)
+  > Word Accuracy:         35.19% (Correct words / Total words)
+  > Levenshtein Distance:  32.48 (Average edits to reach target)
+--------------------------------------------------
+  > Results saved to:     outputs/task1_rnn/predictions.txt
+==================================================
+
